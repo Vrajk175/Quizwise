@@ -85,7 +85,7 @@ Socket.IO room events are used as state-change notifications. Clients retrieve p
 ## Repository structure
 
 ```text
-quizarena/
+quizWise/
 ├── client/
 │   └── src/
 │       ├── components/       # Shared UI and leaderboard components
