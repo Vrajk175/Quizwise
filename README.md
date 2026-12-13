@@ -1,4 +1,4 @@
-# QuizArena
+# QuizWise
 
 **Challenge your mind. Compete in real time.**
 
